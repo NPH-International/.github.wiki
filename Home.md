@@ -24,6 +24,9 @@ Use the resources below to ensure consistency across all repositories and projec
 
 ## 📖 Standards & Guidelines
 
+### Salesforce Projects
+- [Visual Studio Code for Salesforce Development](https://github.com/NPH-International/.github/wiki/Visual-Studio-Code-for-Salesforce-Development)
+
 *Coming soon*
 
 - Branching Strategy
