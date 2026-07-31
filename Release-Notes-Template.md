@@ -1,5 +1,7 @@
-# Release {{tag}}
+Copy the markdown below to use in your release notes.
 
+```
+# Release {{tag}}
 **Release Date:** {{date}}
 
 ## Summary
@@ -33,3 +35,4 @@ _Provide a short summary of the release._
 ## Known Issues
 
 - None.
+```
